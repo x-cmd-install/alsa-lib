@@ -14,19 +14,19 @@ x install alsa-lib
 
 ## Code insight
 
-Total: **110,408** lines of code across **348** files in the top 5 languages.
+Total: **110,677** lines of code across **348** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 85,858 | 23,754 | 9,849 | 150 |
-| CHeader | 13,477 | 7,939 | 2,326 | 87 |
-| Bitbake | 9,300 | 468 | 555 | 79 |
+| C | 86,100 | 23,837 | 9,870 | 150 |
+| CHeader | 13,498 | 7,946 | 2,331 | 87 |
+| Bitbake | 9,306 | 468 | 556 | 79 |
 | Automake | 600 | 9 | 134 | 28 |
 | M4 | 431 | 88 | 50 | 4 |
 
 ## OpenSSF Scorecard
 
-Overall score: **3.6 / 10**
+Overall score: **3.8 / 10**
 
 Lowest-scoring checks:
 
@@ -41,30 +41,30 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 503 · **Forks**: 235 · **Open issues**: 377 · **Contributors**: 195
+- **Stars**: 503 · **Forks**: 235 · **Open issues**: 378 · **Contributors**: 206
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 25 · **Closed issues**: 316 · **Open issues**: 61 · **Commits**: 4712
+- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 4 · **Closed issues**: 321 · **Open issues**: 57 · **Commits**: 4736
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 4 | 0 | 0 | 7 |
-| last60d | 2026-10-01 | 0 | 0 | 10 | 0 | 5 | 11 |
-| 90d | 2026-09-01 | 0 | 0 | 11 | 0 | 6 | 11 |
-| last180d | 2026-06-03 | 0 | 0 | 15 | 5 | 8 | 20 |
-| 360d | 2025-12-05 | 0 | 0 | 19 | 15 | 12 | 63 |
-| last720d | 2024-12-10 | 0 | 0 | 19 | 44 | 23 | 216 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 1 | 0 | 17 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 3 | 3 | 27 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 3 | 4 | 28 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 8 | 5 | 42 |
+| 360d | 2025-12-06 | 0 | 0 | 2 | 19 | 9 | 86 |
+| last720d | 2024-12-11 | 0 | 0 | 2 | 48 | 19 | 240 |
 
 ## Distribution status
 
-Reported by **273** distros on [repology.org](https://repology.org/project/alsa-lib). **86** are ✅ on the latest upstream release, **138** are ⚠️ on an older version.
+Reported by **268** distros on [repology.org](https://repology.org/project/alsa-lib). **86** are ✅ on the latest upstream release, **134** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Debian unstable | `1.2.16` | 🪦 legacy |
+| Debian unstable | `1.2.14` | 🪦 legacy |
 | Debian 14 | `1.2.14` | 🪦 legacy |
 | Debian 13 | `1.2.14` | ⚠️ outdated |
 | Ubuntu 26.04 LTS | `1.2.15.3` | ⚠️ outdated |
@@ -86,4 +86,4 @@ Install metadata for alsa-lib lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:36:27Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:47:40Z._
