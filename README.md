@@ -14,13 +14,13 @@ x install alsa-lib
 
 ## Code insight
 
-Total: **110,694** lines of code across **348** files in the top 5 languages.
+Total: **110,696** lines of code across **348** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 86,116 | 23,837 | 9,870 | 150 |
-| CHeader | 13,499 | 7,946 | 2,331 | 87 |
-| Bitbake | 9,306 | 468 | 556 | 79 |
+| CHeader | 13,499 | 7,966 | 2,331 | 87 |
+| Bitbake | 9,308 | 468 | 556 | 79 |
 | Automake | 600 | 9 | 134 | 28 |
 | M4 | 431 | 88 | 50 | 4 |
 
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 503 · **Forks**: 236 · **Open issues**: 378 · **Contributors**: 207
+- **Stars**: 503 · **Forks**: 235 · **Open issues**: 378 · **Contributors**: 209
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 4 · **Closed issues**: 322 · **Open issues**: 56 · **Commits**: 4742
+- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 2 · **Closed issues**: 323 · **Open issues**: 55 · **Commits**: 4745
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 2 | 1 | 0 | 22 |
-| last60d | 2026-10-09 | 0 | 0 | 2 | 3 | 2 | 31 |
-| 90d | 2026-09-09 | 0 | 0 | 2 | 3 | 3 | 33 |
-| last180d | 2026-06-11 | 0 | 0 | 2 | 8 | 5 | 45 |
-| 360d | 2025-12-13 | 0 | 0 | 2 | 18 | 7 | 92 |
-| last720d | 2024-12-18 | 0 | 0 | 2 | 49 | 18 | 246 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 1 | 0 | 25 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 4 | 0 | 34 |
+| 90d | 2026-09-10 | 0 | 0 | 0 | 4 | 2 | 36 |
+| last180d | 2026-06-12 | 0 | 0 | 0 | 9 | 4 | 48 |
+| 360d | 2025-12-14 | 0 | 0 | 0 | 19 | 6 | 95 |
+| last720d | 2024-12-19 | 0 | 0 | 0 | 50 | 16 | 249 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for alsa-lib lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:29:55Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:12:32Z._
