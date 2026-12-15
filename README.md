@@ -51,31 +51,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 1 | 1 | 0 | 25 |
-| last60d | 2026-10-15 | 0 | 0 | 1 | 3 | 0 | 29 |
-| 90d | 2026-09-15 | 0 | 0 | 1 | 4 | 2 | 35 |
-| last180d | 2026-06-17 | 0 | 0 | 1 | 8 | 4 | 48 |
-| 360d | 2025-12-19 | 0 | 0 | 1 | 18 | 6 | 94 |
-| last720d | 2024-12-24 | 0 | 0 | 1 | 49 | 15 | 249 |
-
-## Distribution status
-
-Reported by **278** distros on [repology.org](https://repology.org/project/alsa-lib). **93** are ✅ on the latest upstream release, **137** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.2.14` | 🪦 legacy |
-| Debian 14 | `1.2.14` | 🪦 legacy |
-| Debian 13 | `1.2.14` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.2.15.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.2.11` | ⚠️ outdated |
-| Arch | `1.2.16.1` | ✅ latest |
-| Homebrew | `1.2.16.1` | ✅ latest |
-| Fedora rawhide | `1.2.16.1` | ✅ latest |
-| Nix unstable | `1.2.16.1` | ✅ latest |
-| Void | `1.2.16.1` | ✅ latest |
-| Alpine edge | `1.2.16.1` | ✅ latest |
-| openSUSE Tumbleweed | `1.2.16.1` | ✅ latest |
+| 30d | 2026-11-15 | 0 | 0 | 1 | 1 | 0 | 25 |
+| last60d | 2026-10-16 | 0 | 0 | 1 | 3 | 0 | 29 |
+| 90d | 2026-09-16 | 0 | 0 | 1 | 4 | 2 | 35 |
+| last180d | 2026-06-18 | 0 | 0 | 1 | 8 | 4 | 48 |
+| 360d | 2025-12-20 | 0 | 0 | 1 | 18 | 6 | 94 |
+| last720d | 2024-12-25 | 0 | 0 | 1 | 49 | 15 | 249 |
 
 ## Improve this data
 
@@ -86,4 +67,4 @@ Install metadata for alsa-lib lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:01:23Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:09:56Z._
