@@ -41,22 +41,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 502 · **Forks**: 237 · **Open issues**: 378 · **Contributors**: 209
+- **Stars**: 502 · **Forks**: 238 · **Open issues**: 378 · **Contributors**: 209
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 7 · **Closed issues**: 323 · **Open issues**: 55 · **Commits**: 4745
+- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 8 · **Closed issues**: 323 · **Open issues**: 55 · **Commits**: 4745
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 5 | 1 | 0 | 17 |
-| last60d | 2026-10-21 | 0 | 0 | 5 | 1 | 0 | 27 |
-| 90d | 2026-09-21 | 0 | 0 | 5 | 4 | 2 | 35 |
-| last180d | 2026-06-23 | 0 | 0 | 5 | 7 | 4 | 48 |
-| 360d | 2025-12-25 | 0 | 0 | 5 | 18 | 6 | 94 |
-| last720d | 2024-12-30 | 0 | 0 | 5 | 48 | 15 | 249 |
+| 30d | 2026-11-21 | 0 | 0 | 6 | 1 | 0 | 17 |
+| last60d | 2026-10-22 | 0 | 0 | 6 | 1 | 0 | 27 |
+| 90d | 2026-09-22 | 0 | 0 | 6 | 4 | 2 | 35 |
+| last180d | 2026-06-24 | 0 | 0 | 6 | 7 | 4 | 48 |
+| 360d | 2025-12-26 | 0 | 0 | 6 | 18 | 6 | 94 |
+| last720d | 2024-12-31 | 0 | 0 | 6 | 48 | 15 | 249 |
+
+## Distribution status
+
+Reported by **277** distros on [repology.org](https://repology.org/project/alsa-lib). **92** are ✅ on the latest upstream release, **137** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.2.14` | 🪦 legacy |
+| Debian 14 | `1.2.14` | 🪦 legacy |
+| Debian 13 | `1.2.14` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.2.15.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.2.11` | ⚠️ outdated |
+| Arch | `1.2.16.1` | ✅ latest |
+| Homebrew | `1.2.16.1` | ✅ latest |
+| Fedora rawhide | `1.2.16.1` | ✅ latest |
+| Nix unstable | `1.2.16.1` | ✅ latest |
+| Void | `1.2.16.1` | ✅ latest |
+| Alpine edge | `1.2.16.1` | ✅ latest |
+| openSUSE Tumbleweed | `1.2.16.1` | ✅ latest |
 
 ## Improve this data
 
@@ -67,4 +86,4 @@ Install metadata for alsa-lib lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:51:17Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:24:18Z._
