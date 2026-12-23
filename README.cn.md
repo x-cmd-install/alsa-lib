@@ -41,7 +41,7 @@ x install alsa-lib
 
 ## 流行度
 
-- **Star**: 502 · **Fork**: 238 · **开放 issue**: 379 · **贡献者**: 211
+- **Star**: 502 · **Fork**: 237 · **开放 issue**: 379 · **贡献者**: 211
 
 ## 累计统计
 
@@ -51,31 +51,12 @@ x install alsa-lib
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 1 | 1 | 24 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 1 | 1 | 34 |
-| 90d | 2026-09-23 | 0 | 0 | 0 | 5 | 2 | 42 |
-| last180d | 2026-06-25 | 0 | 0 | 0 | 8 | 4 | 55 |
-| 360d | 2025-12-27 | 0 | 0 | 0 | 19 | 6 | 101 |
-| last720d | 2025-01-01 | 0 | 0 | 0 | 48 | 15 | 256 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/alsa-lib) 上共有 **277** 个发行版报告此项目。**92** 个 ✅ 已是最新上游版本，**137** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.2.14` | 🪦 legacy |
-| Debian 14 | `1.2.14` | 🪦 legacy |
-| Debian 13 | `1.2.14` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.2.15.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.2.11` | ⚠️ outdated |
-| Arch | `1.2.16.1` | ✅ latest |
-| Homebrew | `1.2.16.1` | ✅ latest |
-| Fedora rawhide | `1.2.16.1` | ✅ latest |
-| Nix unstable | `1.2.16.1` | ✅ latest |
-| Void | `1.2.16.1` | ✅ latest |
-| Alpine edge | `1.2.16.1` | ✅ latest |
-| openSUSE Tumbleweed | `1.2.16.1` | ✅ latest |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 1 | 1 | 24 |
+| last60d | 2026-10-24 | 0 | 0 | 0 | 1 | 1 | 34 |
+| 90d | 2026-09-24 | 0 | 0 | 0 | 5 | 2 | 42 |
+| last180d | 2026-06-26 | 0 | 0 | 0 | 8 | 4 | 55 |
+| 360d | 2025-12-28 | 0 | 0 | 0 | 19 | 6 | 101 |
+| last720d | 2025-01-02 | 0 | 0 | 0 | 48 | 15 | 256 |
 
 ## 改进这些数据
 
@@ -86,4 +67,4 @@ alsa-lib 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:36:59Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:54:12Z._
