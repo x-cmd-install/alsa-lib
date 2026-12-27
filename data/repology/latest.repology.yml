@@ -1,39 +1,47 @@
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.4
-  origversion: 1.2.4-5.el8
-  status: legacy
-  summary: The Advanced Linux Sound Architecture (ALSA) library
-  licenses:
-    - LGPLv2+
+- repo: stalix_dev
+  srcname: lib/alsa/data
+  binname: lib/alsa/data
+  visiblename: lib/alsa/data
+  version: 1.2.16.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
   categories:
-    - System Environment/Libraries
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.5
-  origversion: 1.2.5-4.el8
-  status: legacy
-  summary: The Advanced Linux Sound Architecture (ALSA) library
+    - lib
+- repo: manjaro_unstable
+  subrepo: multilib
+  srcname: lib32-alsa-lib
+  binname: lib32-alsa-lib
+  visiblename: lib32-alsa-lib
+  version: 1.2.16.1
+  origversion: 1.2.16.1-1
+  status: newest
+  summary: An alternative implementation of Linux sound support (32 bit)
   licenses:
-    - LGPLv2+
+    - LGPL-2.1-or-later
+- repo: stalix_dev
+  srcname: lib/alsa
+  binname: lib/alsa
+  visiblename: lib/alsa
+  version: 1.2.16.1
+  origversion: null
+  status: newest
+  maintainers:
+    - anton@samokhvalov.xyz
   categories:
-    - System Environment/Libraries
-- repo: eurolinux_8
-  subrepo: appstream
+    - lib
+- repo: nix_stable_24_05
   srcname: alsa-lib
   visiblename: alsa-lib
-  version: 1.2.6.1
-  origversion: 1.2.6.1-3.el8
+  version: 1.2.11
+  origversion: null
   status: outdated
-  summary: The Advanced Linux Sound Architecture (ALSA) library
+  summary: ALSA, the Advanced Linux Sound Architecture libraries
+  maintainers:
+    - las@protonmail.ch
   licenses:
-    - LGPLv2+
-  categories:
-    - System Environment/Libraries
+    - LGPL-2.1-or-later
 - repo: adelie_current
   subrepo: user
   srcname: alsa-lib
@@ -96,6 +104,15 @@
     - LGPLv2+
   categories:
     - System Environment/Libraries
+- repo: nix_stable_24_05
+  srcname: alsa-lib-with-plugins
+  visiblename: alsa-lib
+  version: 1.2.11
+  origversion: null
+  status: outdated
+  summary: wrapper to ease access to ALSA plugins
+  maintainers:
+    - nix@quidecco.pl
 - repo: almalinux_9
   subrepo: AppStream
   srcname: alsa-lib
@@ -169,6 +186,266 @@
     - ncopa@alpinelinux.org
   licenses:
     - LGPL-2.1-or-later
+- repo: alpine_3_19
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dbg
+  visiblename: alsa-lib-dbg
+  version: 1.2.10
+  origversion: 1.2.10-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_19
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dev
+  visiblename: alsa-lib-dev
+  version: 1.2.10
+  origversion: 1.2.10-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.11
+  origversion: 1.2.11-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dbg
+  visiblename: alsa-lib-dbg
+  version: 1.2.11
+  origversion: 1.2.11-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_20
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dev
+  visiblename: alsa-lib-dev
+  version: 1.2.11
+  origversion: 1.2.11-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.12
+  origversion: 1.2.12-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dbg
+  visiblename: alsa-lib-dbg
+  version: 1.2.12
+  origversion: 1.2.12-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_21
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dev
+  visiblename: alsa-lib-dev
+  version: 1.2.12
+  origversion: 1.2.12-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.14
+  origversion: 1.2.14-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dbg
+  visiblename: alsa-lib-dbg
+  version: 1.2.14
+  origversion: 1.2.14-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_22
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dev
+  visiblename: alsa-lib-dev
+  version: 1.2.14
+  origversion: 1.2.14-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.14
+  origversion: 1.2.14-r2
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dbg
+  visiblename: alsa-lib-dbg
+  version: 1.2.14
+  origversion: 1.2.14-r2
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_23
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dev
+  visiblename: alsa-lib-dev
+  version: 1.2.14
+  origversion: 1.2.14-r2
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.15.3
+  origversion: 1.2.15.3-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dbg
+  visiblename: alsa-lib-dbg
+  version: 1.2.15.3
+  origversion: 1.2.15.3-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_24
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dev
+  visiblename: alsa-lib-dev
+  version: 1.2.15.3
+  origversion: 1.2.15.3-r0
+  status: outdated
+  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.16.1
+  origversion: 1.2.16.1-r0
+  status: newest
+  summary: Advanced Linux Sound Architecture (ALSA) library
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dbg
+  visiblename: alsa-lib-dbg
+  version: 1.2.16.1
+  origversion: 1.2.16.1-r0
+  status: newest
+  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
+- repo: alpine_3_25
+  subrepo: main
+  srcname: alsa-lib
+  binname: alsa-lib-dev
+  visiblename: alsa-lib-dev
+  version: 1.2.16.1
+  origversion: 1.2.16.1-r0
+  status: newest
+  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - LGPL-2.1-or-later
 - repo: alpine_edge
   subrepo: main
   srcname: alsa-lib
@@ -178,266 +455,6 @@
   origversion: 1.2.16.1-r0
   status: newest
   summary: Advanced Linux Sound Architecture (ALSA) library
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_19
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dbg
-  visiblename: alsa-lib-dbg
-  version: 1.2.10
-  origversion: 1.2.10-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_19
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dev
-  visiblename: alsa-lib-dev
-  version: 1.2.10
-  origversion: 1.2.10-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.11
-  origversion: 1.2.11-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dbg
-  visiblename: alsa-lib-dbg
-  version: 1.2.11
-  origversion: 1.2.11-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_20
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dev
-  visiblename: alsa-lib-dev
-  version: 1.2.11
-  origversion: 1.2.11-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.12
-  origversion: 1.2.12-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dbg
-  visiblename: alsa-lib-dbg
-  version: 1.2.12
-  origversion: 1.2.12-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_21
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dev
-  visiblename: alsa-lib-dev
-  version: 1.2.12
-  origversion: 1.2.12-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.14
-  origversion: 1.2.14-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dbg
-  visiblename: alsa-lib-dbg
-  version: 1.2.14
-  origversion: 1.2.14-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_22
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dev
-  visiblename: alsa-lib-dev
-  version: 1.2.14
-  origversion: 1.2.14-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.14
-  origversion: 1.2.14-r2
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dbg
-  visiblename: alsa-lib-dbg
-  version: 1.2.14
-  origversion: 1.2.14-r2
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_23
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dev
-  visiblename: alsa-lib-dev
-  version: 1.2.14
-  origversion: 1.2.14-r2
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.15.3
-  origversion: 1.2.15.3-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dbg
-  visiblename: alsa-lib-dbg
-  version: 1.2.15.3
-  origversion: 1.2.15.3-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_24
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dev
-  visiblename: alsa-lib-dev
-  version: 1.2.15.3
-  origversion: 1.2.15.3-r0
-  status: outdated
-  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_25
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.16.1
-  origversion: 1.2.16.1-r0
-  status: newest
-  summary: Advanced Linux Sound Architecture (ALSA) library
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_25
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dbg
-  visiblename: alsa-lib-dbg
-  version: 1.2.16.1
-  origversion: 1.2.16.1-r0
-  status: newest
-  summary: Advanced Linux Sound Architecture (ALSA) library (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - LGPL-2.1-or-later
-- repo: alpine_3_25
-  subrepo: main
-  srcname: alsa-lib
-  binname: alsa-lib-dev
-  visiblename: alsa-lib-dev
-  version: 1.2.16.1
-  origversion: 1.2.16.1-r0
-  status: newest
-  summary: Advanced Linux Sound Architecture (ALSA) library (development files)
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -595,18 +612,6 @@
     - jordi@debian.org
     - riesebie@lxtec.de
     - themuso@ubuntu.com
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.1.2
-  origversion: 1.2.1.2-3.el8
-  status: legacy
-  summary: The Advanced Linux Sound Architecture (ALSA) library
-  licenses:
-    - LGPLv2+
-  categories:
-    - System Environment/Libraries
 - repo: apertis_v2026
   subrepo: v2026/target
   srcname: alsa-lib
@@ -765,18 +770,6 @@
     - cem@carbslinux.org
   licenses:
     - LGPL-2.1-or-later
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.3.2
-  origversion: 1.2.3.2-1.el8
-  status: legacy
-  summary: The Advanced Linux Sound Architecture (ALSA) library
-  licenses:
-    - LGPLv2+
-  categories:
-    - System Environment/Libraries
 - repo: centos_7
   subrepo: os
   srcname: alsa-lib
@@ -1249,6 +1242,29 @@
   maintainers:
     - compat-32-ports@crux.nu
 - repo: debian_11
+  subrepo: bullseye/main
+  srcname: alsa-lib
+  binnames:
+    - libasound2
+    - libasound2-dev
+    - libasound2-data
+    - libasound2-udeb
+    - libasound2-doc
+    - libasound2-plugin-smixer
+    - libatopology2
+    - libatopology-dev
+  visiblename: alsa-lib
+  version: 1.2.4
+  origversion: 1.2.4-1.1
+  status: outdated
+  maintainers:
+    - pkg-alsa-devel@lists.alioth.debian.org
+    - jordi@debian.org
+    - riesebie@lxtec.de
+    - themuso@ubuntu.com
+  categories:
+    - libs
+- repo: debian_11
   subrepo: bullseye-security/main
   srcname: alsa-lib
   binnames:
@@ -1271,8 +1287,8 @@
     - themuso@ubuntu.com
   categories:
     - libs
-- repo: debian_11
-  subrepo: bullseye/main
+- repo: deepin_23
+  subrepo: main
   srcname: alsa-lib
   binnames:
     - libasound2
@@ -1284,8 +1300,8 @@
     - libatopology2
     - libatopology-dev
   visiblename: alsa-lib
-  version: 1.2.4
-  origversion: 1.2.4-1.1
+  version: 1.2.12
+  origversion: 1.2.12-1deepin1
   status: outdated
   maintainers:
     - pkg-alsa-devel@lists.alioth.debian.org
@@ -1363,25 +1379,6 @@
     - themuso@ubuntu.com
   categories:
     - misc
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: alsa-lib
-  binnames:
-    - alsa-lib
-    - alsa-lib-devel
-    - alsa-ucm
-    - alsa-topology
-    - alsa-lib-debuginfo
-    - alsa-lib-debugsource
-  visiblename: alsa-lib
-  version: 1.2.9
-  origversion: 1.2.9-1.el9
-  status: legacy
-  summary: The Advanced Linux Sound Architecture (ALSA) library
-  licenses:
-    - LGPLv2+
-  categories:
-    - Unspecified
 - repo: debian_14
   subrepo: forky/main
   srcname: alsa-lib
@@ -1513,29 +1510,6 @@
   version: 1.2.16.1
   origversion: 1.2.16.1-3
   status: newest
-  maintainers:
-    - pkg-alsa-devel@lists.alioth.debian.org
-    - jordi@debian.org
-    - riesebie@lxtec.de
-    - themuso@ubuntu.com
-  categories:
-    - libs
-- repo: deepin_23
-  subrepo: main
-  srcname: alsa-lib
-  binnames:
-    - libasound2
-    - libasound2-dev
-    - libasound2-data
-    - libasound2-udeb
-    - libasound2-doc
-    - libasound2-plugin-smixer
-    - libatopology2
-    - libatopology-dev
-  visiblename: alsa-lib
-  version: 1.2.12
-  origversion: 1.2.12-1deepin1
-  status: outdated
   maintainers:
     - pkg-alsa-devel@lists.alioth.debian.org
     - jordi@debian.org
@@ -1617,6 +1591,66 @@
   version: 1.1.8
   origversion: 1.1.8-7
   status: outdated
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.1.2
+  origversion: 1.2.1.2-3.el8
+  status: legacy
+  summary: The Advanced Linux Sound Architecture (ALSA) library
+  licenses:
+    - LGPLv2+
+  categories:
+    - System Environment/Libraries
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.3.2
+  origversion: 1.2.3.2-1.el8
+  status: legacy
+  summary: The Advanced Linux Sound Architecture (ALSA) library
+  licenses:
+    - LGPLv2+
+  categories:
+    - System Environment/Libraries
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.4
+  origversion: 1.2.4-5.el8
+  status: legacy
+  summary: The Advanced Linux Sound Architecture (ALSA) library
+  licenses:
+    - LGPLv2+
+  categories:
+    - System Environment/Libraries
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.5
+  origversion: 1.2.5-4.el8
+  status: legacy
+  summary: The Advanced Linux Sound Architecture (ALSA) library
+  licenses:
+    - LGPLv2+
+  categories:
+    - System Environment/Libraries
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.6.1
+  origversion: 1.2.6.1-3.el8
+  status: outdated
+  summary: The Advanced Linux Sound Architecture (ALSA) library
+  licenses:
+    - LGPLv2+
+  categories:
+    - System Environment/Libraries
 - repo: eurolinux_9
   subrepo: appstream
   srcname: alsa-lib
@@ -1706,6 +1740,25 @@
   visiblename: alsa-lib
   version: 1.2.8
   origversion: 1.2.8-3.el9
+  status: legacy
+  summary: The Advanced Linux Sound Architecture (ALSA) library
+  licenses:
+    - LGPLv2+
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: alsa-lib
+  binnames:
+    - alsa-lib
+    - alsa-lib-devel
+    - alsa-ucm
+    - alsa-topology
+    - alsa-lib-debuginfo
+    - alsa-lib-debugsource
+  visiblename: alsa-lib
+  version: 1.2.9
+  origversion: 1.2.9-1.el9
   status: legacy
   summary: The Advanced Linux Sound Architecture (ALSA) library
   licenses:
@@ -1816,23 +1869,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: updates
-  srcname: alsa-lib
-  binnames:
-    - alsa-lib
-    - alsa-lib-devel
-    - alsa-ucm
-    - alsa-topology
-  visiblename: alsa-lib
-  version: 1.2.15.3
-  origversion: 1.2.15.3-1.fc42
-  status: outdated
-  summary: The Advanced Linux Sound Architecture (ALSA) library
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: release
   srcname: alsa-lib
   binnames:
@@ -1844,6 +1880,23 @@
   version: 1.2.13
   origversion: 1.2.13-4.fc42
   status: legacy
+  summary: The Advanced Linux Sound Architecture (ALSA) library
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: updates
+  srcname: alsa-lib
+  binnames:
+    - alsa-lib
+    - alsa-lib-devel
+    - alsa-ucm
+    - alsa-topology
+  visiblename: alsa-lib
+  version: 1.2.15.3
+  origversion: 1.2.15.3-1.fc42
+  status: outdated
   summary: The Advanced Linux Sound Architecture (ALSA) library
   licenses:
     - LGPL-2.1-or-later
@@ -1999,17 +2052,6 @@
     - emulation@freebsd.org
   categories:
     - audio
-- repo: manjaro_unstable
-  subrepo: multilib
-  srcname: lib32-alsa-lib
-  binname: lib32-alsa-lib
-  visiblename: lib32-alsa-lib
-  version: 1.2.16.1
-  origversion: 1.2.16.1-1
-  status: newest
-  summary: An alternative implementation of Linux sound support (32 bit)
-  licenses:
-    - LGPL-2.1-or-later
 - repo: freebsd
   srcname: audio/linux-c7-alsa-lib
   binname: linux-c7-alsa-lib
@@ -2035,6 +2077,17 @@
     - LGPL-2.1
   categories:
     - media-libs
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: alsa-lib
+  binname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.16.1
+  origversion: 1.2.16.1-1
+  status: newest
+  summary: An alternative implementation of Linux sound support
+  licenses:
+    - LGPL-2.1-or-later
 - repo: gentoo
   srcname: media-libs/alsa-lib
   visiblename: media-libs/alsa-lib
@@ -2143,17 +2196,6 @@
     - LGPL-2.1
   categories:
     - media-libs
-- repo: nix_stable_24_05
-  srcname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.11
-  origversion: null
-  status: outdated
-  summary: ALSA, the Advanced Linux Sound Architecture libraries
-  maintainers:
-    - las@protonmail.ch
-  licenses:
-    - LGPL-2.1-or-later
 - repo: liguros_stable
   srcname: media-libs/alsa-lib
   visiblename: media-libs/alsa-lib
@@ -2223,6 +2265,15 @@
     - LGPLv2+
   categories:
     - Sound/Utilities
+- repo: nix_stable_26_05
+  srcname: alsa-lib-with-plugins
+  visiblename: alsa-lib
+  version: 1.2.15.3
+  origversion: null
+  status: outdated
+  summary: Wrapper to ease access to ALSA plugins
+  maintainers:
+    - fallback-mnt-nix@repology
 - repo: mageia_10
   subrepo: core/updates
   srcname: libalsa2
@@ -2275,25 +2326,25 @@
   categories:
     - Sound/Utilities
 - repo: manjaro_stable
-  subrepo: extra
-  srcname: alsa-lib
-  binname: alsa-lib
-  visiblename: alsa-lib
+  subrepo: multilib
+  srcname: lib32-alsa-lib
+  binname: lib32-alsa-lib
+  visiblename: lib32-alsa-lib
   version: 1.2.16.1
   origversion: 1.2.16.1-1
   status: newest
-  summary: An alternative implementation of Linux sound support
+  summary: An alternative implementation of Linux sound support (32 bit)
   licenses:
     - LGPL-2.1-or-later
 - repo: manjaro_stable
-  subrepo: multilib
-  srcname: lib32-alsa-lib
-  binname: lib32-alsa-lib
-  visiblename: lib32-alsa-lib
+  subrepo: extra
+  srcname: alsa-lib
+  binname: alsa-lib
+  visiblename: alsa-lib
   version: 1.2.16.1
   origversion: 1.2.16.1-1
   status: newest
-  summary: An alternative implementation of Linux sound support (32 bit)
+  summary: An alternative implementation of Linux sound support
   licenses:
     - LGPL-2.1-or-later
 - repo: manjaro_testing
@@ -2318,26 +2369,6 @@
   summary: An alternative implementation of Linux sound support (32 bit)
   licenses:
     - LGPL-2.1-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: alsa-lib
-  binname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.16.1
-  origversion: 1.2.16.1-1
-  status: newest
-  summary: An alternative implementation of Linux sound support
-  licenses:
-    - LGPL-2.1-or-later
-- repo: nix_stable_24_05
-  srcname: alsa-lib-with-plugins
-  visiblename: alsa-lib
-  version: 1.2.11
-  origversion: null
-  status: outdated
-  summary: wrapper to ease access to ALSA plugins
-  maintainers:
-    - nix@quidecco.pl
 - repo: nix_stable_24_11
   srcname: alsa-lib
   visiblename: alsa-lib
@@ -2409,15 +2440,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - LGPL-2.1-or-later
-- repo: nix_stable_26_05
-  srcname: alsa-lib-with-plugins
-  visiblename: alsa-lib
-  version: 1.2.15.3
-  origversion: null
-  status: outdated
-  summary: Wrapper to ease access to ALSA plugins
-  maintainers:
-    - fallback-mnt-nix@repology
 - repo: nix_stable_26_11
   srcname: alsa-lib
   visiblename: alsa-lib
@@ -2480,17 +2502,6 @@
     - LGPLv2+
   categories:
     - Unspecified
-- repo: stalix_dev
-  srcname: lib/alsa/data
-  binname: lib/alsa/data
-  visiblename: lib/alsa/data
-  version: 1.2.16.1
-  origversion: null
-  status: newest
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - lib
 - repo: openeuler_22_03_lts_sp3
   srcname: alsa-lib
   binnames:
@@ -2622,6 +2633,19 @@
     - themuso@ubuntu.com
   categories:
     - libs
+- repo: openwrt_23_05_x86_64
+  subrepo: packages
+  srcname: feeds/packages/libs/alsa-lib
+  binname: aserver
+  visiblename: aserver
+  version: 1.2.9
+  origversion: 1.2.9-1
+  status: outdated
+  maintainers:
+    - thess@kitschensync.net
+    - tripolar@gmx.at
+  categories:
+    - sound
 - repo: openkylin_1_0
   subrepo: yangtze-proposed/main
   srcname: alsa-lib
@@ -2714,19 +2738,6 @@
     - themuso@ubuntu.com
   categories:
     - libs
-- repo: openwrt_23_05_x86_64
-  subrepo: packages
-  srcname: feeds/packages/libs/alsa-lib
-  binname: aserver
-  visiblename: aserver
-  version: 1.2.9
-  origversion: 1.2.9-1
-  status: outdated
-  maintainers:
-    - thess@kitschensync.net
-    - tripolar@gmx.at
-  categories:
-    - sound
 - repo: openkylin_2_0_bedrock
   subrepo: nile.bedrock-proposed/main
   srcname: alsa-lib
@@ -2859,6 +2870,20 @@
     - LGPLv2+
   categories:
     - Sound
+- repo: solus
+  srcname: alsa-lib
+  binname: alsa-lib-32bit-devel
+  visiblename: alsa-lib-32bit-devel
+  version: 1.2.16.1
+  origversion: null
+  status: newest
+  summary: Development files for 32-bit alsa-lib
+  maintainers:
+    - clint@eschberger.info
+  licenses:
+    - LGPL-2.1-or-later
+  categories:
+    - programming.devel
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: alsa-lib
@@ -3033,7 +3058,7 @@
   categories:
     - libs
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: alsa-lib
   binnames:
     - libasound2t64
@@ -3056,7 +3081,7 @@
   categories:
     - libs
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: alsa-lib
   binnames:
     - libasound2t64
@@ -3174,20 +3199,6 @@
     - themuso@ubuntu.com
   categories:
     - libs
-- repo: slitaz_i486
-  srcname: alsa-lib
-  binname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.7
-  origversion: null
-  status: outdated
-  summary: Alsa sound libraries.
-  maintainers:
-    - pankso@slitaz.org
-  licenses:
-    - LGPL2.1
-  categories:
-    - multimedia
 - repo: pureos_landing
   subrepo: landing/main
   srcname: alsa-lib
@@ -3429,17 +3440,20 @@
   status: outdated
   maintainers:
     - volkerdi@slackware.com
-- repo: stalix_dev
-  srcname: bin/aserver
-  binname: bin/aserver
-  visiblename: bin/aserver
-  version: 1.2.16.1
+- repo: slitaz_i486
+  srcname: alsa-lib
+  binname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.2.7
   origversion: null
-  status: newest
+  status: outdated
+  summary: Alsa sound libraries.
   maintainers:
-    - anton@samokhvalov.xyz
+    - pankso@slitaz.org
+  licenses:
+    - LGPL2.1
   categories:
-    - bin
+    - multimedia
 - repo: slitaz_i486
   srcname: alsa-lib
   binname: alsa-lib-dev
@@ -3526,20 +3540,6 @@
     - debug
 - repo: solus
   srcname: alsa-lib
-  binname: alsa-lib-32bit-devel
-  visiblename: alsa-lib-32bit-devel
-  version: 1.2.16.1
-  origversion: null
-  status: newest
-  summary: Development files for 32-bit alsa-lib
-  maintainers:
-    - clint@eschberger.info
-  licenses:
-    - LGPL-2.1-or-later
-  categories:
-    - programming.devel
-- repo: solus
-  srcname: alsa-lib
   binname: alsa-lib-dbginfo
   visiblename: alsa-lib-dbginfo
   version: 1.2.16.1
@@ -3610,16 +3610,16 @@
   categories:
     - lib
 - repo: stalix_dev
-  srcname: lib/alsa
-  binname: lib/alsa
-  visiblename: lib/alsa
+  srcname: bin/aserver
+  binname: bin/aserver
+  visiblename: bin/aserver
   version: 1.2.16.1
   origversion: null
   status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
-    - lib
+    - bin
 - repo: starkos
   subrepo: main
   srcname: alsa-lib
@@ -3653,6 +3653,29 @@
     - GPL
   categories:
     - base/system base/kernel
+- repo: ubuntu_24_04
+  subrepo: noble-updates/main
+  srcname: alsa-lib
+  binnames:
+    - libasound2t64
+    - libasound2-dev
+    - libasound2-data
+    - libasound2-udeb
+    - libasound2-doc
+    - libasound2-plugin-smixer
+    - libatopology2t64
+    - libatopology-dev
+  visiblename: alsa-lib
+  version: 1.2.11
+  origversion: 1.2.11-1ubuntu0.6
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - jordi@debian.org
+    - riesebie@lxtec.de
+    - themuso@ubuntu.com
+  categories:
+    - sound
 - repo: termux
   srcname: alsa-lib
   binname: alsa-lib
@@ -3676,6 +3699,29 @@
   categories:
     - System Environment/Libraries
 - repo: ubuntu_20_04
+  subrepo: focal-updates/main
+  srcname: alsa-lib
+  binnames:
+    - libasound2
+    - libasound2-dev
+    - libasound2-data
+    - libasound2-udeb
+    - libasound2-doc
+    - libasound2-plugin-smixer
+    - libatopology2
+    - libatopology-dev
+  visiblename: alsa-lib
+  version: 1.2.2
+  origversion: 1.2.2-2.1ubuntu2.5
+  status: outdated
+  maintainers:
+    - pkg-alsa-devel@lists.alioth.debian.org
+    - jordi@debian.org
+    - riesebie@lxtec.de
+    - themuso@ubuntu.com
+  categories:
+    - sound
+- repo: ubuntu_20_04
   subrepo: focal/main
   srcname: alsa-lib
   binnames:
@@ -3698,8 +3744,8 @@
     - themuso@ubuntu.com
   categories:
     - sound
-- repo: ubuntu_20_04
-  subrepo: focal-updates/main
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/main
   srcname: alsa-lib
   binnames:
     - libasound2
@@ -3711,11 +3757,11 @@
     - libatopology2
     - libatopology-dev
   visiblename: alsa-lib
-  version: 1.2.2
-  origversion: 1.2.2-2.1ubuntu2.5
+  version: 1.2.6.1
+  origversion: 1.2.6.1-1ubuntu1.4
   status: outdated
   maintainers:
-    - pkg-alsa-devel@lists.alioth.debian.org
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - jordi@debian.org
     - riesebie@lxtec.de
     - themuso@ubuntu.com
@@ -3744,39 +3790,6 @@
     - themuso@ubuntu.com
   categories:
     - sound
-- repo: vylen
-  subrepo: extra
-  srcname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.2.16.1
-  origversion: 1.2.16.1-1
-  status: newest
-  summary: An alternative implementation of Linux sound support
-  maintainers:
-    - wonkru-dev@proton.me
-- repo: ubuntu_22_04
-  subrepo: jammy-updates/main
-  srcname: alsa-lib
-  binnames:
-    - libasound2
-    - libasound2-dev
-    - libasound2-data
-    - libasound2-udeb
-    - libasound2-doc
-    - libasound2-plugin-smixer
-    - libatopology2
-    - libatopology-dev
-  visiblename: alsa-lib
-  version: 1.2.6.1
-  origversion: 1.2.6.1-1ubuntu1.4
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - jordi@debian.org
-    - riesebie@lxtec.de
-    - themuso@ubuntu.com
-  categories:
-    - sound
 - repo: ubuntu_24_04
   subrepo: noble/main
   srcname: alsa-lib
@@ -3792,29 +3805,6 @@
   visiblename: alsa-lib
   version: 1.2.11
   origversion: 1.2.11-1build2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - jordi@debian.org
-    - riesebie@lxtec.de
-    - themuso@ubuntu.com
-  categories:
-    - sound
-- repo: ubuntu_24_04
-  subrepo: noble-updates/main
-  srcname: alsa-lib
-  binnames:
-    - libasound2t64
-    - libasound2-dev
-    - libasound2-data
-    - libasound2-udeb
-    - libasound2-doc
-    - libasound2-plugin-smixer
-    - libatopology2t64
-    - libatopology-dev
-  visiblename: alsa-lib
-  version: 1.2.11
-  origversion: 1.2.11-1ubuntu0.6
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3916,29 +3906,6 @@
   categories:
     - sound
 - repo: ubuntu_26_04
-  subrepo: resolute-updates/main
-  srcname: alsa-lib
-  binnames:
-    - libasound2t64
-    - libasound2-dev
-    - libasound2-data
-    - libasound2-udeb
-    - libasound2-doc
-    - libasound2-plugin-smixer
-    - libatopology2t64
-    - libatopology-dev
-  visiblename: alsa-lib
-  version: 1.2.15.3
-  origversion: 1.2.15.3-1ubuntu1.3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - jordi@debian.org
-    - riesebie@lxtec.de
-    - themuso@ubuntu.com
-  categories:
-    - sound
-- repo: ubuntu_26_04
   subrepo: resolute/main
   srcname: alsa-lib
   binnames:
@@ -3953,6 +3920,29 @@
   visiblename: alsa-lib
   version: 1.2.15.3
   origversion: 1.2.15.3-1ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - jordi@debian.org
+    - riesebie@lxtec.de
+    - themuso@ubuntu.com
+  categories:
+    - sound
+- repo: ubuntu_26_04
+  subrepo: resolute-updates/main
+  srcname: alsa-lib
+  binnames:
+    - libasound2t64
+    - libasound2-dev
+    - libasound2-data
+    - libasound2-udeb
+    - libasound2-doc
+    - libasound2-plugin-smixer
+    - libatopology2t64
+    - libatopology-dev
+  visiblename: alsa-lib
+  version: 1.2.15.3
+  origversion: 1.2.15.3-1ubuntu1.3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -4030,6 +4020,66 @@
     - themuso@ubuntu.com
   categories:
     - sound
+- repo: vaur
+  srcname: android-aarch64-alsa-lib
+  binname: android-aarch64-alsa-lib
+  visiblename: android-aarch64-alsa-lib
+  version: 1.2.15.2
+  origversion: 1.2.15.2-1
+  status: outdated
+  summary: An alternative implementation of Linux sound support (Android aarch64)
+  maintainers:
+    - mariavalkonen@aur
+  licenses:
+    - LGPL-2.1-or-later
+- repo: vaur
+  srcname: android-armv7a-eabi-alsa-lib
+  binname: android-armv7a-eabi-alsa-lib
+  visiblename: android-armv7a-eabi-alsa-lib
+  version: 1.2.15.2
+  origversion: 1.2.15.2-1
+  status: outdated
+  summary: An alternative implementation of Linux sound support (Android armv7a-eabi)
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - LGPL-2.1-or-later
+- repo: vaur
+  srcname: android-riscv64-alsa-lib
+  binname: android-riscv64-alsa-lib
+  visiblename: android-riscv64-alsa-lib
+  version: 1.2.15.2
+  origversion: 1.2.15.2-1
+  status: outdated
+  summary: An alternative implementation of Linux sound support (Android riscv64)
+  maintainers:
+    - tuulihamalainen@aur
+  licenses:
+    - LGPL-2.1-or-later
+- repo: vaur
+  srcname: android-x86-64-alsa-lib
+  binname: android-x86-64-alsa-lib
+  visiblename: android-x86-64-alsa-lib
+  version: 1.2.15.2
+  origversion: 1.2.15.2-1
+  status: outdated
+  summary: An alternative implementation of Linux sound support (Android x86-64)
+  maintainers:
+    - minnasyrjala@aur
+  licenses:
+    - LGPL-2.1-or-later
+- repo: vaur
+  srcname: android-x86-alsa-lib
+  binname: android-x86-alsa-lib
+  visiblename: android-x86-alsa-lib
+  version: 1.2.15.2
+  origversion: 1.2.15.2-1
+  status: outdated
+  summary: An alternative implementation of Linux sound support (Android x86)
+  maintainers:
+    - mauroanguissola@aur
+  licenses:
+    - LGPL-2.1-or-later
 - repo: vcpkg
   srcname: alsa
   visiblename: alsa
@@ -4063,16 +4113,16 @@
     - cinerea0@protonmail.com
   licenses:
     - LGPL-2.1-or-later
-- repo: wikidata
-  srcname: Q379635
-  visiblename: Advanced Linux Sound Architecture
+- repo: vylen
+  subrepo: extra
+  srcname: alsa-lib
+  visiblename: alsa-lib
   version: 1.2.16.1
-  origversion: null
+  origversion: 1.2.16.1-1
   status: newest
-  summary: software framework
-  licenses:
-    - GNU General Public License, version 3.0
-    - GNU Lesser General Public License
+  summary: An alternative implementation of Linux sound support
+  maintainers:
+    - wonkru-dev@proton.me
 - repo: xrepo
   srcname: alsa-lib
   visiblename: alsa-lib
@@ -4082,30 +4132,6 @@
   summary: The Advanced Linux Sound Architecture (ALSA) provides audio and MIDI functionality to the Linux operating system.
   licenses:
     - LGPL-2.1
-- repo: amazon_2
-  srcname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.1.4.1
-  origversion: 1.1.4.1-2.amzn2.0.2
-  status: outdated
-  summary: The Advanced Linux Sound Architecture (ALSA) library
-  licenses:
-    - LGPLv2+
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
-- repo: amazon_2
-  srcname: alsa-lib
-  visiblename: alsa-lib
-  version: 1.1.4.1
-  origversion: 1.1.4.1-2.amzn2
-  status: outdated
-  summary: The Advanced Linux Sound Architecture (ALSA) library
-  licenses:
-    - LGPLv2+
-  categories:
-    - System Environment/Libraries
-  vulnerable: true
 - repo: amazon_1
   subrepo: main
   srcname: alsa-lib
@@ -4136,6 +4162,30 @@
   visiblename: alsa-lib
   version: 1.1.4.1
   origversion: 1.1.4.1-2.amzn2.0.1
+  status: outdated
+  summary: The Advanced Linux Sound Architecture (ALSA) library
+  licenses:
+    - LGPLv2+
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.1.4.1
+  origversion: 1.1.4.1-2.amzn2.0.2
+  status: outdated
+  summary: The Advanced Linux Sound Architecture (ALSA) library
+  licenses:
+    - LGPLv2+
+  categories:
+    - System Environment/Libraries
+  vulnerable: true
+- repo: amazon_2
+  srcname: alsa-lib
+  visiblename: alsa-lib
+  version: 1.1.4.1
+  origversion: 1.1.4.1-2.amzn2
   status: outdated
   summary: The Advanced Linux Sound Architecture (ALSA) library
   licenses:
@@ -4200,28 +4250,6 @@
     - sound
   vulnerable: true
 - repo: ubuntu_18_04
-  subrepo: bionic-updates/main
-  srcname: alsa-lib
-  binnames:
-    - libasound2
-    - libasound2-dev
-    - libasound2-data
-    - libasound2-udeb
-    - libasound2-doc
-    - libasound2-plugin-smixer
-  visiblename: alsa-lib
-  version: 1.1.3
-  origversion: 1.1.3-5ubuntu0.6
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - jordi@debian.org
-    - riesebie@lxtec.de
-    - themuso@ubuntu.com
-  categories:
-    - sound
-  vulnerable: true
-- repo: ubuntu_18_04
   subrepo: bionic/main
   srcname: alsa-lib
   binnames:
@@ -4237,6 +4265,28 @@
   status: outdated
   maintainers:
     - pkg-alsa-devel@lists.alioth.debian.org
+    - jordi@debian.org
+    - riesebie@lxtec.de
+    - themuso@ubuntu.com
+  categories:
+    - sound
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic-updates/main
+  srcname: alsa-lib
+  binnames:
+    - libasound2
+    - libasound2-dev
+    - libasound2-data
+    - libasound2-udeb
+    - libasound2-doc
+    - libasound2-plugin-smixer
+  visiblename: alsa-lib
+  version: 1.1.3
+  origversion: 1.1.3-5ubuntu0.6
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - jordi@debian.org
     - riesebie@lxtec.de
     - themuso@ubuntu.com
