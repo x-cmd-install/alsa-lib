@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:40:23Z
+  collectedAt: 2027-01-02T06:04:28Z
 timeline:
   created: 2018-10-22
   lastCommit: 2026-12-21
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 505
+  star: 506
   watcher: 17
-  fork: 239
+  fork: 241
   release: 0
   contributor: 211
   pullRequest: 164
@@ -32,7 +32,7 @@ language:
 totalBytes: 4213222
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 3
@@ -40,7 +40,7 @@ recent:
     openIssue: 1
     commit: 15
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 3
@@ -48,7 +48,7 @@ recent:
     openIssue: 1
     commit: 33
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 3
@@ -56,15 +56,15 @@ recent:
     openIssue: 2
     commit: 42
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 3
-    closedIssue: 7
+    closedIssue: 6
     openIssue: 4
     commit: 55
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
     openPR: 3
@@ -72,7 +72,7 @@ recent:
     openIssue: 6
     commit: 99
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 0
     openPR: 3
@@ -88,7 +88,7 @@ total:
   commit: 4752
 ---
 path: /home/runner/.x-repo/github.com/alsa-project/alsa-lib
-collectedAt: 2027-01-01T06:40:27Z
+collectedAt: 2027-01-02T06:04:33Z
 loc:
   C:
     code: 86116
